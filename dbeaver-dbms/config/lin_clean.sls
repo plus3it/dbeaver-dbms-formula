@@ -1,9 +1,6 @@
 # -*- coding: utf-8 -*-
 # vim: ft=sls
 
-{%- set tplroot = tpldir.split('/')[0] %}
-{%- from tplroot ~ "/map.jinja" import mapdata as dbeaver_dbms with context %}
-
 {#- Paths mirrored from lin_file.sls #}
 {%- set skel_dbeaver_data = '/etc/skel/.local/share/DBeaverData' %}
 

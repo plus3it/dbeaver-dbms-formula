@@ -5,7 +5,6 @@
 {%- set tplroot = tpldir.split('/')[0] %}
 {%- set sls_package_install = tplroot ~ '.package.install' %}
 {%- from tplroot ~ "/map.jinja" import mapdata as dbeaver_dbms with context %}
-{%- from tplroot ~ "/libtofs.jinja" import files_switch with context %}
 {%- set selected_edition = dbeaver_dbms.pkg.get('requested_edition', 'community') %}
 {%- set install_dir = 'C:\\Program Files\\DBeaver\\' ~ selected_edition %}
 {%- set ini_file = install_dir ~ '\\dbeaver.ini' %}
