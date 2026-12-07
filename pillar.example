@@ -1,4 +1,4 @@
-dbeaver-dbms
+dbeaver-dbms:
   lookup:
     pkg:
       name:               # (Linux) Optional: Overrides the default value,
@@ -8,7 +8,7 @@ dbeaver-dbms
                           # * 'dbeaver-ue': "Ultimate" edition
                           # Each of the above are "Pro" editions. For more
                           # information, see https://dbeaver.com/edition/
-      download_uri:       # Optional: Overrids the default value:
+      download_uri:       # Optional: Overrides the default value:
                           #   https://dbeaver.io/files/dbeaver-ce-latest-linux-x86_64.rpm
                           # May be an `http://`, `https://` or `s3://` URI.
       download_sig:       # Optional: URI of signature file. No default-value.
@@ -18,7 +18,7 @@ dbeaver-dbms
                           # 'community'. Any of the following values are
                           # recognized:
                           # * 'enterprise': "Enterprise" edition
-                          # * 'lite':       "Light"edition
+                          # * 'lite':       "Light" edition
                           # * 'ultimate':   "Ultimate" edition
                           # Each of the above are "Pro" editions. For more
                           # information, see https://dbeaver.com/edition/
@@ -31,6 +31,13 @@ dbeaver-dbms
         [...ELIDED...]    # of "http://", "https://" or "s3://" and represent a
         - name: <LABEL_N> # URI reachable by the configuration-target and
           source: <URI_N> # represent a "JAR" file-type
+      driver_repo_path:   # (Windows) Optional: Parent directory for the seeded
+                          # drivers. Overrides the default value:
+                          #   C:\ProgramData\DBeaver\Drivers
+
+    jvm_tunes:            # (Windows) Optional: JVM memory settings, in MB
+      heap_initial:       # Optional: Overrides the default value, '1024'
+      heap_max:           # Optional: Overrides the default value, '4096'
 
     java_version:         # (Linux) Optional: Desired JDK version to install.
                           # DBeaver requires version 21 as minimum. This formula
