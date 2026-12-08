@@ -25,6 +25,5 @@ values:
     # * Ultimate:   https://dbeaver.com/files/dbeaver-ue-latest-linux-x86_64.rpm
     # Are valid
     download_uri: 'https://dbeaver.io/files/dbeaver-ce-latest-linux-x86_64.rpm'
-  config_dir: '/etc/dbeaver-dbms'
   java_version: '25'
 ...

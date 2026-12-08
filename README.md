@@ -25,7 +25,7 @@ Executes the `package` and `config` states to install and configure the dBeaver 
 
 ### dbeaver-dbms.clean
 
-Executes the `package` and `config` states' `clean` actions to fully uninstall the dBeaver DBMS and remove previously-installed browser policy-configs (and, on Windows, associated registry entries)
+Executes the `package` and `config` states' `clean` actions to fully uninstall the dBeaver DBMS and remove the client-configuration files (and, on Windows, associated registry entries)
 
 ### dbeaver-dbms.package
 
@@ -33,7 +33,7 @@ Executes _just_ the `package` state to install the dBeaver DBMS package.
 
 ### dbeaver-dbms.package.clean
 
-Executes _just_ the `package.clean` state to uninstall the dBeaver DBMS package.
+Executes the `package.clean` state to uninstall the dBeaver DBMS package. It also runs `config.clean`.
 
 ### dbeaver-dbms.config
 
@@ -41,7 +41,7 @@ Executes _just_ the `config` state to install/configure the dBeaver DBMS client-
 
 ### dbeaver-dbms.config.clean
 
-Executes _just_ the `config` state to uninstall the dBeaver DBMS client-configuration (etc.) files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
+Executes _just_ the `config.clean` state to uninstall the dBeaver DBMS client-configuration (etc.) files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
 
 
 
